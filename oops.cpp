@@ -18,13 +18,20 @@ int main(){
     return 0;
     
 }*/
-#include <iostream>
-using namespace std;
+////////// pattern revision ///////
 
-int main() {
-    cout << "Tu zaroori sa hai mujhko, zinda rehne ke liye";
-    cout << "\nHey buddy\n";
-    cout << "maka laadli beham mein na rahiye, maka maanas maare jaa yahan\n";
-    cout << "Meow laadli, ghop-ghop-ghop";
+// pattern 2 - 1234-1234-1234-1234
+#include<iostream>
+using namespace std;
+int main(){
+    int n;
+    cout << "Enter  n :";
+    cin >> n;
+    for(int i=1; i<=n; i++){
+        for(int j=1; j<=n; j++){
+            cout <<;
+        }
+        cout << endl;
+    }
     return 0;
 }

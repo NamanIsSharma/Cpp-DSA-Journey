@@ -140,7 +140,7 @@ int main() {
     return 0;
 }*/
 
-#include <iostream>
+/*#include <iostream>
 using namespace std;
 
 int main() {
@@ -148,5 +148,44 @@ int main() {
     int* p = &a;
     cout <<p<<"\n";
     cout << *p;
+    return 0;
+}*/
+
+
+/*#include<bits/stdc++.h>
+using namespace std;
+int CountDigits(int n){
+    int count = 0;
+    while(n>0){
+        int lastdigit = n % 10;          // count digits of a number
+        count++;
+        n /= 10;
+    }
+    return count;
+}
+int main(){
+    int n;
+    cin >> n;
+    cout << CountDigits(n);
+    return 0;
+}*/
+
+
+#include<bits/stdc++.h>
+using namespace std;
+int ReverseOfNo(int n){
+    int rev = 0;
+    while(n!=0){
+        int lastdigit = n % 10;
+        rev = (rev*10) + lastdigit;       // reverse of a number
+        n /= 10;
+    }
+    return rev;
+}
+int main(){
+    int n;
+    cout << "Enter n: ";
+    cin >> n;
+    cout << ReverseOfNo(n);
     return 0;
 }
