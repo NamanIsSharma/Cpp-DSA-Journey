@@ -191,7 +191,7 @@ int main(){
 }*/
 
 
-#include<bits/stdc++.h>
+/* #include<bits/stdc++.h>
 #include <climits>
 using namespace std;
 bool PalindromeOfNo(int n){
@@ -201,7 +201,7 @@ bool PalindromeOfNo(int n){
         int lastdigit = n % 10;
         rev = (rev * 10) + lastdigit;
 
-        if(rev > INT_MAX || rev < INT_MIN){
+        if(rev > INT_MAX || rev < INT_MIN){           // palindrome number
             return 0;
         }
         n /= 10;
@@ -220,4 +220,30 @@ int main(){
 
     cout << PalindromeOfNo(n);
     return 0;
+}*/
+
+
+#include<bits/stdc++.h>
+using namespace std;
+bool Armstrong(int n){
+    int sum = 0;
+    int original = n;
+    while(n!=0){
+        int ld = n % 10;
+        sum = sum + (ld*ld*ld);
+        n /= 10;
+    }
+    if(sum == original){
+        return true;
+    }
+    else{
+        return false;
+    }
+}
+int main(){
+    int n;
+    cout << "enter n: ";
+    cin >> n;
+
+    cout << Armstrong(n);
 }
