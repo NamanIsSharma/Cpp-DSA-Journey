@@ -171,7 +171,7 @@ int main(){
 }*/
 
 
-#include<bits/stdc++.h>
+/* #include<bits/stdc++.h>
 using namespace std;
 int ReverseOfNo(int n){
     int rev = 0;
@@ -187,5 +187,37 @@ int main(){
     cout << "Enter n: ";
     cin >> n;
     cout << ReverseOfNo(n);
+    return 0;
+}*/
+
+
+#include<bits/stdc++.h>
+#include <climits>
+using namespace std;
+bool PalindromeOfNo(int n){
+    int rev = 0;
+    int original = n;
+    while(n!=0){
+        int lastdigit = n % 10;
+        rev = (rev * 10) + lastdigit;
+
+        if(rev > INT_MAX || rev < INT_MIN){
+            return 0;
+        }
+        n /= 10;
+    }
+    if(rev == original){
+        return true;
+    }
+    else{
+        return false;
+    }
+}
+int main(){
+    int n;
+    cout << "Enter n :";
+    cin >> n;
+
+    cout << PalindromeOfNo(n);
     return 0;
 }
