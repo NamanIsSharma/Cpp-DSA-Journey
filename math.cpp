@@ -1,5 +1,5 @@
 ///////// extraction of digits ////////
-/* #include <iostream>
+/*#include <iostream>
 using namespace std;
 
 int main() {
@@ -129,7 +129,7 @@ int main() {
 }*/
 
 // Armstrong Using Function
-#include <iostream>
+/*#include <iostream>
 using namespace std;
 bool CheckArmstrong(int n){
     int sum = 0;
@@ -148,7 +148,7 @@ int main() {
     cin >> n;
     cout << CheckArmstrong(n);
     return 0;
-}
+}*/
 
 ////////// print all divisors of a number  /////////
 /* #include <iostream>
@@ -164,11 +164,11 @@ int main() {
     return 0;
 }*/
 
-/*#include <iostream>
+/* #include <iostream>
 using namespace std;
 int sum_N(int n){
     int sum = 0;
-    for(int i=0; i<n; i++){
+    for(int i=0; i<n; i++){    sum of no to N 
         sum += i;
     }
     return sum;
@@ -180,3 +180,29 @@ int main() {
     cout<<sum_N(n);
     return 0;
 }*/
+
+#include<bits/stdc++.h>
+using namespace std;
+
+int largestNo(int n){
+    int largest = 0;
+    if(n==0){   // if the no is 0
+        return 0;
+    }
+    while(n>0){
+        int digit = n % 10;
+        if(digit>largest){      // largest digit in the no
+            largest = digit;
+        }
+        n/=10;
+    }
+    return largest;
+}
+int main(){
+    int n;
+    cout << "Enter n: ";
+    cin >> n;
+    cout << largestNo(n);
+    return 0;
+}
+

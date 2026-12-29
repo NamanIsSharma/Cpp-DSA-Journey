@@ -223,7 +223,7 @@ int main(){
 }*/
 
 
-#include<bits/stdc++.h>
+/*#include<bits/stdc++.h>
 using namespace std;
 bool Armstrong(int n){
     int sum = 0;
@@ -246,4 +246,20 @@ int main(){
     cin >> n;
 
     cout << Armstrong(n);
-}
+}*/
+
+/*#include <iostream>
+using namespace std;
+
+int main() {
+    int n, sum = 0;
+    cout << "Enter n: ";     // sum of digits of no
+    cin >> n;
+    while(n>0){
+        int ld = n % 10;
+        sum += ld;
+        n/=10;
+    }
+    cout << sum;
+    return 0;
+}*/
