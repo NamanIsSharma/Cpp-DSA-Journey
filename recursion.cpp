@@ -137,7 +137,7 @@ int main() {
 
 /////////////////////////  revision of recursion ///////////////////
 
-#include<bits/stdc++.h>
+/*#include<bits/stdc++.h>
 using namespace std;
 
 int factorialN(int n){
@@ -150,5 +150,36 @@ int main(){
     int n;
     cin >> n;
     cout << factorialN(n);
+    return 0;
+}*/
+
+/*#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    string a = "abc";     // printing a string
+//    reverse(a.begin(),a.end()); // reversing string using stl->reverse
+    int i=0,j=a.length()-1;
+    while(i<j){
+        swap(a[i],a[j]);  // reversing using loop
+        i++;
+        j--;
+    }
+    cout << a;
+    return 0;
+}*/
+
+#include<bits/stdc++.h>
+using namespace std;
+void reverseString(string str, int i){
+    if(i>=str.length()){
+        return;
+    }
+    reverseString(str,i+1);        // reversing string using Recursion
+    cout << str[i];
+}
+int main(){
+    string str;
+    cin >> str;
+    reverseString(str,0); 
     return 0;
 }
