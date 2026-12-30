@@ -135,4 +135,20 @@ int main() {
     return 0;
 }*/
 
+/////////////////////////  revision of recursion ///////////////////
 
+#include<bits/stdc++.h>
+using namespace std;
+
+int factorialN(int n){
+    if(n<=1){ //base case     
+        return 1;
+    }
+    return n * factorialN(n-1);//recursive case          // factorial
+}
+int main(){
+    int n;
+    cin >> n;
+    cout << factorialN(n);
+    return 0;
+}
