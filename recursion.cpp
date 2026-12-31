@@ -168,10 +168,10 @@ int main(){
     return 0;
 }*/
 
-#include<bits/stdc++.h>
+/*#include<bits/stdc++.h>
 using namespace std;
 void reverseString(string str, int i){
-    if(i>=str.length()){
+    if(i>=str.length()){ //base case
         return;
     }
     reverseString(str,i+1);        // reversing string using Recursion
@@ -181,5 +181,24 @@ int main(){
     string str;
     cin >> str;
     reverseString(str,0); 
+    return 0;
+}*/
+
+
+#include <iostream>
+using namespace std;
+int fibonacci(int n){
+    if(n==0){
+        return 0;
+    }
+    if(n==1){
+        return 1;
+    }
+    return fibonacci(n-1) + fibonacci(n-2);  // fibonacci
+}
+int main() {
+    int n;
+    cin >> n;
+    cout << fibonacci(n);
     return 0;
 }
